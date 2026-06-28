@@ -9,16 +9,17 @@ import { createClient } from '@/lib/supabase/client'
 const NAV = [
   { href: '/dashboard', label: 'Dashboard' },
   { href: '/materials', label: 'Study Hub' },
-  { href: '/practice', label: 'Practice' },
-  { href: '/resume', label: 'Resume' },
-  { href: '/jobs', label: 'Opportunities' },
-  { href: '/profile', label: 'Profile' },
+  { href: '/practice',  label: 'Practice' },
+  { href: '/roadmap',   label: 'My Roadmaps' },
+  { href: '/resume',    label: 'Resume' },
+  { href: '/jobs',      label: 'Opportunities' },
+  { href: '/profile',   label: 'Profile' },
 ]
 
 const ADMIN_CREATE_LINKS = [
-  { href: '/materials/upload', label: 'Upload Material' },
+  { href: '/materials/upload',      label: 'Upload Material' },
   { href: '/practice/problems/new', label: 'New Problem' },
-  { href: '/jobs/post', label: 'Post Listing' },
+  { href: '/jobs/post',             label: 'Post Listing' },
 ]
 
 export default function Sidebar() {

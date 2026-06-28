@@ -2,7 +2,7 @@ import { createServerClient } from '@supabase/ssr'
 import type { CookieOptions } from '@supabase/ssr'
 import { NextRequest, NextResponse } from 'next/server'
 
-const PROTECTED = ['/dashboard', '/materials', '/practice', '/resume', '/jobs', '/profile', '/onboarding', '/admin', '/recruiter']
+const PROTECTED = ['/dashboard', '/materials', '/practice', '/resume', '/jobs', '/profile', '/onboarding', '/admin', '/recruiter', '/roadmap']
 const AUTH_ROUTES = ['/auth/login', '/auth/signup']
 const ADMIN_ROUTES = ['/admin']
 const RECRUITER_ROUTES = ['/recruiter']
